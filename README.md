@@ -54,7 +54,8 @@
 Aqui estão alguns projetos desenvolvidos durante
 meu processo de aprendizagem:
 
-- [Meus projetos](https://github.com/SEU-USUARIO/meus-projetos)
+
+- [Estudos].(https://github.com/Naoki-blip/Estudos).
 
 ---
 
