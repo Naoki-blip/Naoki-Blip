@@ -55,7 +55,8 @@ Aqui estão alguns projetos desenvolvidos durante
 meu processo de aprendizagem:
 
 
-- [Estudos].(https://github.com/Naoki-blip/Estudos).
+- Estudos -- (https://github.com/Naoki-blip/Estudos)
+- Pokedéx -- (https://github.com/Naoki-blip/Pokedex-js)
 
 ---
 
